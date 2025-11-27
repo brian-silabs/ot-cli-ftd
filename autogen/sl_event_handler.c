@@ -21,6 +21,7 @@
 #include "nvm3_default.h"
 #include "sl_cos.h"
 #include "sl_iostream_handles.h"
+#include "sl_rail_util_rf_path_switch.h"
 
 void sli_driver_permanent_allocation(void)
 {
@@ -77,6 +78,7 @@ void sl_stack_init(void)
   sl_rail_util_pti_init();
   sl_rail_util_rssi_init();
   sl_ot_sys_init();
+  sl_rail_util_rf_path_switch_init();
 }
 
 void sl_internal_app_init(void)

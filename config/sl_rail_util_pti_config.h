@@ -53,16 +53,25 @@
 // <<< sl:start pin_tool >>>
 // <pti signal=DOUT,(DFRAME),(DCLK)> SL_RAIL_UTIL_PTI
 // $[PTI_SL_RAIL_UTIL_PTI]
+#ifndef SL_RAIL_UTIL_PTI_PERIPHERAL             
 #define SL_RAIL_UTIL_PTI_PERIPHERAL              PTI
+#endif
 
 // PTI DOUT on PD04
+#ifndef SL_RAIL_UTIL_PTI_DOUT_PORT              
 #define SL_RAIL_UTIL_PTI_DOUT_PORT               SL_GPIO_PORT_D
+#endif
+#ifndef SL_RAIL_UTIL_PTI_DOUT_PIN               
 #define SL_RAIL_UTIL_PTI_DOUT_PIN                4
+#endif
 
 // PTI DFRAME on PD05
+#ifndef SL_RAIL_UTIL_PTI_DFRAME_PORT            
 #define SL_RAIL_UTIL_PTI_DFRAME_PORT             SL_GPIO_PORT_D
+#endif
+#ifndef SL_RAIL_UTIL_PTI_DFRAME_PIN             
 #define SL_RAIL_UTIL_PTI_DFRAME_PIN              5
-
+#endif
 
 // [PTI_SL_RAIL_UTIL_PTI]$
 

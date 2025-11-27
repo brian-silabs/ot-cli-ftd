@@ -26,10 +26,10 @@ include:
 sdk: {vendor: null, id: simplicity_sdk, version: 2025.6.2}
 toolchain_settings: []
 component:
-- {id: EFR32MG24A010F1536GM48}
+- {id: EFR32ZG28B312F1024IM68}
 - {id: bootloader_interface}
-- {id: brd4001a}
-- {id: brd4186a}
+- {id: brd4002a}
+- {id: brd4400b}
 - {id: clock_manager}
 - {id: iostream_recommended_console}
 - {id: ot_cli_source}

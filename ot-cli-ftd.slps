@@ -7,9 +7,9 @@
     <properties key="universalConfig.toolchainCompatibility" value="gcc"/>
     <properties key="projectCommon.toolchainId" value="gcc:0.0.0"/>
     <properties key="projectCommon.overwriteCopiedSources" value="false"/>
-    <properties key="projectCommon.boardIds" value="brd4001a:0.0.0.A01 brd4186a:0.0.0.A04"/>
+    <properties key="projectCommon.boardIds" value="brd4400b:0.0.0.A00 brd4002a:0.0.0.A06"/>
     <properties key="projectCommon.kitId" value=""/>
-    <properties key="projectCommon.partId" value="mcu.arm.efr32.mg24.efr32mg24a010f1536gm48"/>
+    <properties key="projectCommon.partId" value="mcu.arm.efr32.zg28.efr32zg28b312f1024im68"/>
     <properties key="universalConfig.projectTypeIds" value="visual-studio-code"/>
     <properties key="projectCommon.importModeId" value="COPY"/>
     <properties key="universalConfig.compSelProjInstanceId" value="1764247336084"/>

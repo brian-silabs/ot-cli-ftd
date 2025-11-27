@@ -82,7 +82,7 @@
 // <o SL_CLOCK_MANAGER_HFXO_CTUNE> CTUNE <0-255>
 // <d> 140
 #ifndef SL_CLOCK_MANAGER_HFXO_CTUNE
-#define SL_CLOCK_MANAGER_HFXO_CTUNE    87
+#define SL_CLOCK_MANAGER_HFXO_CTUNE    96
 #endif
 
 // <o SL_CLOCK_MANAGER_HFXO_PRECISION> Precision in PPM <0-65535>
@@ -190,7 +190,7 @@
 // <o SL_CLOCK_MANAGER_LFXO_CTUNE> CTUNE <0-127>
 // <d> 63
 #ifndef SL_CLOCK_MANAGER_LFXO_CTUNE
-#define SL_CLOCK_MANAGER_LFXO_CTUNE    36
+#define SL_CLOCK_MANAGER_LFXO_CTUNE    37
 #endif
 
 // <o SL_CLOCK_MANAGER_LFXO_PRECISION> LFXO precision in PPM <0-65535>
@@ -329,25 +329,6 @@
 // <d> cmuHFRCOEM23Freq_19M0Hz
 #ifndef SL_CLOCK_MANAGER_HFRCOEM23_BAND
 #define SL_CLOCK_MANAGER_HFRCOEM23_BAND    cmuHFRCOEM23Freq_19M0Hz
-#endif
-// </h>
-
-// <h> LFRCO Settings
-// <o SL_CLOCK_MANAGER_LFRCO_PRECISION> Precision Mode
-// <i> Precision mode uses hardware to automatically re-calibrate the LFRCO
-// <i> against a crystal driven by the HFXO. Hardware detects temperature
-// <i> changes and initiates a re-calibration of the LFRCO as needed when
-// <i> operating in EM0, EM1, or EM2. If a re-calibration is necessary and the
-// <i> HFXO is not active, the precision mode hardware will automatically
-// <i> enable HFXO for a short time to perform the calibration. EM4 operation is
-// <i> not allowed while precision mode is enabled.
-// <i> If high precision is selected on devices that do not support it, default
-// <i> precision will be used.
-// <cmuPrecisionDefault=> Default precision
-// <cmuPrecisionHigh=> High precision
-// <d> cmuPrecisionDefault
-#ifndef SL_CLOCK_MANAGER_LFRCO_PRECISION
-#define SL_CLOCK_MANAGER_LFRCO_PRECISION    cmuPrecisionDefault
 #endif
 // </h>
 
